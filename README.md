@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/hero.png" alt="MemoryBank+ — расширенная система памяти для AI-ассистентов" width="820">
+</p>
+
 # MemoryBank+
 
 > **MemoryBank+** — стек для вайб-кодинга: память, workflow, граф кода и companion-плагины для AI-агентов (Claude Code, Cursor, Codex, Windsurf) в одном инсталляторе.
