@@ -1,0 +1,41 @@
+{
+  "_comment": "Map of supported targets → where the installer puts files. Used as documentation. install.sh has these hardcoded for portability.",
+  "targets": {
+    "claude": {
+      "name": "Claude Code",
+      "command_dir": "~/.claude/commands/",
+      "rules_file": "CLAUDE.md",
+      "rules_scope": "project-root"
+    },
+    "cursor": {
+      "name": "Cursor",
+      "command_dir": ".cursor/commands/",
+      "rules_file": ".cursorrules",
+      "rules_scope": "project-root"
+    },
+    "codex": {
+      "name": "Codex CLI",
+      "command_dir": "~/.codex/prompts/",
+      "rules_file": "AGENTS.md",
+      "rules_scope": "project-root",
+      "uses_adapters": "memory-bank/docs/codex-*.md"
+    },
+    "generic": {
+      "name": "Generic / Windsurf / other",
+      "command_dir": ".memory-bank-commands/",
+      "rules_file": "AGENTS.md",
+      "rules_scope": "project-root"
+    }
+  },
+  "languages": ["ru", "en"],
+  "command_list": [
+    "mb-init",
+    "mb-bootstrap",
+    "van",
+    "plan",
+    "creative",
+    "build",
+    "reflect",
+    "archive"
+  ]
+}

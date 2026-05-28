@@ -1,0 +1,32 @@
+# Memory Bank workflow
+
+В корне проекта есть `memory-bank/` — структурированная память. Перед задачей прочитай:
+- `memory-bank/README.md` (один раз за сессию)
+- `memory-bank/tasks.md` (активные задачи)
+- `memory-bank/activeContext.md` (текущий фокус)
+
+## Workflow задачи
+
+```
+/van → /plan → /creative → /build → /reflect → /archive
+```
+
+- L1 (фикс): /van → /build → /archive
+- L2 (улучшение): /van → /plan → /build → /reflect → /archive
+- L3 (фича): /van → /plan → /creative → /build → /reflect → /archive
+- L4 (система): полный цикл + фазная реализация
+
+## Дисциплина чтения
+
+- Перед Glob/Grep/Read по src/ — сначала `memory-bank/docs/component-map.md`.
+- Для `system-patterns/` и `style-guide/` — сначала `_index.md`, потом точечно.
+- Для `plans/`, `archive/`, `reflection/` — не читай пачкой. Только конкретный файл.
+- codegraph (если установлен): структурные вопросы «где символ / кто вызывает» — у графа (`codegraph_*` / `memory-bank/codegraph/graph.json`) до `grep`. Лид, не пруф — blast-radius проверяй в коде.
+
+## Параллельная работа
+
+В shared-файлах `memory-bank/` блоки разных задач защищены HTML-маркерами `<!-- TASK #NNNN BEGIN ... END -->`. Чужие блоки не трогай. Пиши только в свой.
+
+## Edit > Write
+
+Для shared-файлов `memory-bank/` (tasks.md, activeContext.md, progress.md, projectbrief.md, productContext.md, techContext.md) — только Edit, никогда Write.
